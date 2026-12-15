@@ -141,7 +141,7 @@ My research spans autism, cognitive psychology, behavioural neuroscience, and di
       </p>
 
       <p>
-      Firstly, I investigated how spoken intentions and visual evidence guide predictive social perception. Across four experiments, results supported a dual-process model whereby top-down expectations shape early perception, but are overridden by visual input once motion begins. This led to the 'kinematic dominance hypothesis', suggesting that motion cues dominate perception once movement begins due to their higher precision in predictive social perception. A publication from this chapter, examining how inferred mental states guide our perception, is now live and can be accessed in the Research tab.
+      Firstly, I investigated how spoken intentions and visual evidence guide predictive social perception. Across four experiments, results supported a dual-process model whereby top-down expectations shape early perception, but are overridden by visual input once motion begins. This led to the 'kinematic dominance hypothesis', suggesting that motion cues dominate perception once movement begins due to their higher precision in predictive social perception. A publication from this chapter, examining how inferred mental states guide our perception, is now live and can be accessed in the Publications tab.
       </p>
 
       <p>
