@@ -104,7 +104,7 @@ My research spans autism, cognitive psychology, behavioural neuroscience, and di
 <!-- PhD -->
 <div class="research-project">
 
-  <h2>Predictive Perception in Autism (PhD thesis - 2025) </h2>
+  <h2>Predictive Perception in Autism (PhD thesis) - 2025 </h2>
 
   <p class="research-summary">
   Investigating predictive social perception, motor coordination, and neurotype differences through behavioural experiments and motion capture technology.
