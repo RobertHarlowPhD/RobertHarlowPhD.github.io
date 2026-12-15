@@ -113,7 +113,8 @@ The archive below documents topics covered across our ReproducibiliTea journal c
     </p>
 
     <p>
-      This week’s session focuses on GitHub - A service used to publicly archive elements of research and manage projects. Users can directly upload and edit repositories with version control. GitHub provides extensive and quick collaboration, with cloning of publicly archived repositories aiding feedback and reproducibility, as researchers can access and reuse materials from previous studies. Similarly, researchers can view published analysis code, suggest edits and build upon projects. The extensive use of GitHub makes collaboration and open practices easy. This ReproducibiliTea session introduces GitHub, discusses how it can be used, and allows attendees opportunity to have a go setting up an account. A very useful session for researchers just starting out! As a note: This website was made using GitHub!
+      This week’s session focuses on GitHub - A service used to publicly archive elements of research and manage projects. Users can directly upload and edit repositories with version control. GitHub provides extensive and quick collaboration, with cloning of publicly archived repositories aiding feedback and reproducibility, as researchers can access and reuse materials from previous studies. Similarly, researchers can view published analysis code, suggest edits and build upon projects. The extensive use of GitHub makes collaboration and open practices easy. This ReproducibiliTea session introduces GitHub, discusses how it can be used, and allows attendees opportunity to have a go setting up an account. A very useful session for researchers just starting out! 
+      As a note: This website was made using GitHub, with zero costs!
     </p>
 
   </div>
