@@ -12,7 +12,7 @@ My research spans autism, cognitive psychology, behavioural neuroscience, and di
 <!-- NCODE -->
 <div class="research-project">
 
-  <h2>NCODE - Digital Autism Assessment</h2>
+  <h2>NCODE - Digital Autism Assessment - 2026 </h2>
 
   <p class="research-summary">
   Exploring multimodal approaches that could contribute to more accessible and efficient autism assessment.
@@ -58,7 +58,7 @@ My research spans autism, cognitive psychology, behavioural neuroscience, and di
 <!-- EEG -->
 <div class="research-project">
 
-  <h2>EEG and social prediction in Autism</h2>
+  <h2>EEG and social prediction in Autism - 2026 </h2>
 
   <p class="research-summary">
   Investigating how autistic and non-autistic people predict the actions of others using EEG and behavioural methods.
@@ -104,7 +104,7 @@ My research spans autism, cognitive psychology, behavioural neuroscience, and di
 <!-- PhD -->
 <div class="research-project">
 
-  <h2>Predictive Perception in Autism</h2>
+  <h2>Predictive Perception in Autism (PhD thesis - 2025) </h2>
 
   <p class="research-summary">
   Investigating predictive social perception, motor coordination, and neurotype differences through behavioural experiments and motion capture technology.
