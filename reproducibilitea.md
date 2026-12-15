@@ -13,7 +13,7 @@ permalink: /reproducibilitea/
 
 As Local Network Lead for the UK Reproducibility Network at the University of Plymouth, I co-organised the [ReproducibiliTea](https://reproducibilitea.org/about/) journal club, bringing together staff and postgraduate researchers to discuss reproducibility, transparency and open research practices. I greatly enjoyed this, and it even led to me meeting the [Institute For Replication](https://www.i4replication.org/) in Barcelona, Spain, where I led a discussion about incentivizing open science to more disciplines. The podcast of this can be listened to [HERE](https://open.spotify.com/episode/2P9HFzaBVAF6YLqHbvRGer), and corresponding blog post read [HERE](https://www.ukrn.org/2026/08/30/institute-for-replication-workshop-barcelona-july-2026/) 
 
-The archive below documents topics covered across our sessions, including publication bias, preregistration, open data, reproducible workflows and wider issues in research culture.
+The archive below documents topics covered across our ReproducibiliTea journal club sessions, including publication bias, preregistration, open data, reproducible workflows and wider issues in research culture.
 
 
 <!-- SESSION 1 -->
